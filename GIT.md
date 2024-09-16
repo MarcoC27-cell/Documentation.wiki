@@ -1,4 +1,4 @@
-#  GIT
+
 ## Concepto de Git
 Git es un sistema de control de versiones distribuido que permite a los desarrolladores rastrear los cambios en el código, colaborar con otros desarrolladores y gestionar diferentes versiones del código fuente en un proyecto. Creado por Linus Torvalds en 2005, Git es ampliamente utilizado en el desarrollo de software para mantener un historial de modificaciones, revertir cambios si es necesario y trabajar en diferentes ramas de desarrollo simultáneamente.
 ## Comandos comunes de Git y su propósito
