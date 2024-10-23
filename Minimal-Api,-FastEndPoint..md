@@ -1,7 +1,7 @@
 # **Minimal Api:**
 Una Minimal API en .NET es un enfoque ligero y simplificado para crear APIs HTTP, introducido en .NET 6. Está diseñada para ser fácil de usar, con menos código y una estructura mínima en comparación con las aplicaciones web más complejas, como las que usan MVC (Model-View-Controller) o Web API tradicionales.
 
-## ¿Para que sirve?
+### ¿Para que sirve?
 Las Minimal APIs son útiles cuando necesitas construir APIs rápidas y ligeras sin necesidad de una estructura robusta o compleja. Es ideal para:
 
 
@@ -13,12 +13,12 @@ Las Minimal APIs son útiles cuando necesitas construir APIs rápidas y ligeras 
 
 -Aplicaciones serverless que buscan un arranque rápido y con bajo consumo de recursos.
 
-## ¿Como funciona?
+### ¿Como funciona?
 
 
 Funciona utilizando una estructura más directa y menos ceremoniosa en comparación con Web API. Los desarrolladores definen endpoints directamente en el archivo Program.cs, sin necesidad de crear controladores o configurar rutas complejas.
 
-## Características:
+### Características:
 
 
 - Menos código: No se requieren clases de controlador, solo métodos mínimos.
@@ -54,7 +54,7 @@ FastEndpoints es un framework ligero y de alto rendimiento en .NET para construi
 
 Un endpoint en el contexto de las aplicaciones web o APIs (interfaces de programación de aplicaciones) es un punto de acceso o una URL específica donde una aplicación puede recibir solicitudes y devolver respuestas a los clientes. Es el lugar donde se expone una funcionalidad o un recurso particular de un servicio web, y es utilizado por los clientes (como navegadores, aplicaciones móviles, o servicios de backend) para interactuar con el servidor.
 
-## **Características de FastEndpoints:**
+### **Características de FastEndpoints:**
 
 - Rendimiento: Está optimizado para ser más rápido que los controladores tradicionales de ASP.NET Core.
 
@@ -71,7 +71,7 @@ Un endpoint en el contexto de las aplicaciones web o APIs (interfaces de program
 - Sin Controllers: No utiliza controladores como el enfoque clásico de ASP.NET Web API. En su lugar, cada endpoint se maneja con una clase dedicada que define el comportamiento específico.
 
 
-**Ejemplo:**
+### Ejemplo:
 
 public class HelloEndpoint : Endpoint<HelloRequest, HelloResponse>
 {
