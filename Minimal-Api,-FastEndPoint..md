@@ -50,6 +50,10 @@ app.Run();
 
 FastEndpoints es un framework ligero y de alto rendimiento en .NET para construir APIs RESTful. Ofrece una alternativa más sencilla y rápida en comparación con ASP.NET Core tradicional, pero manteniendo la flexibilidad y extensibilidad necesarias para aplicaciones más grandes.
 
+## EndPoint; 
+
+Un endpoint en el contexto de las aplicaciones web o APIs (interfaces de programación de aplicaciones) es un punto de acceso o una URL específica donde una aplicación puede recibir solicitudes y devolver respuestas a los clientes. Es el lugar donde se expone una funcionalidad o un recurso particular de un servicio web, y es utilizado por los clientes (como navegadores, aplicaciones móviles, o servicios de backend) para interactuar con el servidor.
+
 ## **Características de FastEndpoints:**
 
 - Rendimiento: Está optimizado para ser más rápido que los controladores tradicionales de ASP.NET Core.
@@ -98,6 +102,7 @@ public class HelloResponse
     public string Message { get; set; }
 }
 
-
+## ASP.NET Core:
+ASP.NET Core es un framework de desarrollo web de código abierto creado por Microsoft. Es una evolución de ASP.NET (la versión original), pero con varias mejoras clave, como ser multiplataforma, modular y de alto rendimiento. ASP.NET Core se utiliza para crear aplicaciones web modernas, APIs, servicios web y aplicaciones en tiempo real.
 
 
