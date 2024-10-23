@@ -67,7 +67,36 @@ FastEndpoints es un framework ligero y de alto rendimiento en .NET para construi
 - Sin Controllers: No utiliza controladores como el enfoque clásico de ASP.NET Web API. En su lugar, cada endpoint se maneja con una clase dedicada que define el comportamiento específico.
 
 
+**Ejemplo:**
 
+public class HelloEndpoint : Endpoint<HelloRequest, HelloResponse>
+{
+    public override void Configure()
+    {
+        Verbs(Http.GET);
+        Routes("/hello/{Name}");
+        AllowAnonymous();
+    }
+
+    public override async Task HandleAsync(HelloRequest req, CancellationToken ct)
+    {
+        var response = new HelloResponse
+        {
+            Message = $"Hello, {req.Name}!"
+        };
+        await SendAsync(response);
+    }
+}
+
+public class HelloRequest
+{
+    public string Name { get; set; }
+}
+
+public class HelloResponse
+{
+    public string Message { get; set; }
+}
 
 
 
