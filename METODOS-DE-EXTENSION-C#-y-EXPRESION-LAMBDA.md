@@ -81,3 +81,19 @@ int primerPar = numeros.Where(n => n % 2 == 0).FirstOrDefault();
 - Encapsulación: Puedes agregar funcionalidad adicional sin alterar el diseño original de la clase.
 
 - Flexibilidad: Se pueden aplicar a tipos existentes como las clases de .NET o incluso a tipos que no están bajo tu control, como los de bibliotecas externas.
+
+## Expresión Lambda
+
+
+Una expresión lambda es una forma concisa de definir funciones anónimas que pueden ser utilizadas en lugares donde normalmente se espera un delegado o una función.
+ 
+** Ejemplo básico de lambda:**
+ 
+
+Func<int, int> cuadrado = x => x * x;
+
+Console.WriteLine(cuadrado(5)); // Output: 25
+ 
+En ASP.NET Core, se suelen utilizar lambdas para definir rutas en MapGet, MapPost, etc.:
+ 
+app.MapGet("/saludo", () => "Hola Mundo");
